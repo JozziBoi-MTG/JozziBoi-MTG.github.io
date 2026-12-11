@@ -1,0 +1,1529 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<cockatrice_carddatabase version='4'>
+	<sets>
+		<set>
+			<name>SB</name>
+			<longname>Street Brawl</longname>
+			<settype>Custom</settype>
+			<releasedate>2026-12-11</releasedate>
+		</set>
+	</sets>
+	<cards>
+		<card>
+			<name>Crashout</name>
+			<text>As an additional cost to cast Crashout, sacrifice a creature.
+Crashout deals damage equal to the sacrificed creature&apos;s power divided as you choose among any number of targets.
+Surveil X, where X is the sacrificed creature&apos;s power.</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/0.jpg" num="46">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Suppressive Tonic</name>
+			<text>Flash
+When Suppressive Tonic enters, tap enchanted creature.
+As long as enchanted creature is tapped, it loses all abilities.</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/1.jpg" num="28">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Staked Vendetta</name>
+			<text>Enchant creature you don&apos;t control.
+When enchanted creature dies, draw a card. Draw an additional card if its power is 3 or greater.
+Discard a card: Tap enchanted creature.</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/2.jpg" num="42">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>B</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Horrors Without</name>
+			<text>Horrors Without costs {2} less to cast as long as there are thirteen or more cards in a graveyard.
+Destroy target creature. Its controller discards a card.</text>
+			<set rarity="uncommon" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/3.jpg" num="37">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2BB</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Cracked Shot</name>
+			<text>Cracked Shot deals damage to any target equal to the number of card types among cards in your graveyard.</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/4.jpg" num="45">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Hearth Dregs</name>
+			<text>Whenever you cast a spell, put a charge counter on Hearth Dregs.
+{T}, Remove seven charge counter from Hearth Dregs and sacrifice it: Hearth Dregs deals 5 damage to any target.
+{T}: Add one mana of any color.</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/5.jpg" num="77">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Masterstroke</name>
+			<text>As an additional cost to cast Masterstroke, reveal another card from your hand.
+Manifest the revealed card, then put X +1/+1 counters on it, where X is the revealed card&apos;s mana value. (To manifest a card, put it onto the battlefield face down as a 2/2 creature. Turn it face up any time for its mana cost if it&apos;s a creature card.)</text>
+			<set rarity="rare" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/6.jpg" num="63">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3GG</manacost>
+				<cmc>5</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Diabolic Scheme</name>
+			<text>Target creature you control gains undying until end of turn. When that creature dies this turn, destroy another target creature. (When that creature dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner&apos;s control with a +1/+1 counter on it.)</text>
+			<set rarity="uncommon" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/7.jpg" num="33">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Sanguine Nouveau</name>
+			<text>Flying
+Sanguine Nouveau has first strike and vigilance as long as an opponent has lost 1 or more life this turn.</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/8.jpg" num="40">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Vampire</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Sanguine Cataclysm</name>
+			<text>Flash
+Whenever a creature dealt damage damage by Sanguine Cataclysm this turn dies, that creature&apos;s controller loses 3 life.</text>
+			<set rarity="uncommon" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/9.jpg" num="39">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Vampire Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>5B</manacost>
+				<cmc>6</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Fencing Egotist</name>
+			<text>First strike (This creature deals combat damage before creatures without first strike.)
+Hexproof (This creature can&apos;t be the target of spells or abilities your opponents control.)</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/10.jpg" num="7">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Devil Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost>WW</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Venerable Gridmaster</name>
+			<text>Whenever you draw a card, untap Venerable Gridmaster.
+{T}: Target creature gains vigilance until end of turn. Scry 1.
+{U}, {T}: Tap target creature.</text>
+			<set rarity="uncommon" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/11.jpg" num="30">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>4U</manacost>
+				<cmc>5</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Covered Retreat</name>
+			<text>Remove target attacking creature you control from combat and untap it.
+You gain 2 life.
+Draw a card.
+Flashback {2}{W} (You may cast this card from your graveyard for its flashback cost. Then exile it.)</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/12.jpg" num="5">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Tough</name>
+			<text>Target creature gains indestructible until end of turn. Until end of turn, whenever a creature dealt damage by that creature this turn dies, you may pay {1}. If you do, draw a card.</text>
+			<set rarity="uncommon" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/13.jpg" num="13">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Absolute Venator</name>
+			<text>Reach
+Protection from Devils, from Vampires, from Werewolves, and from Zombies.</text>
+			<set rarity="uncommon" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/14.jpg" num="1">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Cleric Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Borrowed Decree</name>
+			<text>At the beginning of your upkeep, create a 2/2 black Zombie creature token with decayed. (It can&apos;t block. When it attacks, sacrifice it at end of combat.)</text>
+			<set rarity="rare" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/15.jpg" num="32">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Lich&apos;s Hand</name>
+			<text>Equipped creature has &quot;Whenever this creature attacks, create a 2/2 black Zombie creature token with decayed that&apos;s tapped and attacking.&quot;
+Equip {2}</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/16.jpg" num="78">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Soulful Necromancer</name>
+			<text>Whenever a Zombie enters under your control, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
+Delirium — As long as there are four or more card types among cards in your graveyard, Soulful Necromancer gets +2/+1.</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/17.jpg" num="41">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Leashed Butcher</name>
+			<text>Whenever Leashed Butcher deals damage to a creature, choose one —
+• Put a -1/-1 counter on that creature.
+• Put a +1/+1 counter on Leashed Butcher.</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/18.jpg" num="61">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Artist of Stalled Life</name>
+			<text>Whenever you draw a card, you may pay {U}. If you do, create a 0/1 blue Wall creature token with defender.</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/19.jpg" num="16">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human</type>
+				<maintype>Creature</maintype>
+				<manacost>UU</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Ritual Nurse</name>
+			<text>{T}: Prevent the next X damage that would be dealt to target creature, where X is Ritual Nurse&apos;s power.
+{W}, {T}: Exile target card from a graveyard, then exile up to one target enchantment. Activate only if Ritual Nurse&apos;s power is 4 or greater.</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/20.jpg" num="10">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Cleric</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>People&apos;s Punk</name>
+			<text>Battle cry (Whenever this creature attacks, each other attacking creature gets +1/+0 until end of turn.)
+{G}{G}: People&apos;s Punk gains indestructible until end of turn.</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/21.jpg" num="65">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Goat Rebel</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Mystic Servant</name>
+			<text>Mystic Servant can&apos;t be blocked.
+Evolve (Whenever a creature you control enters, if that creature has greater power or toughness than this creature, put a +1/+1 counter on this creature.)</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/22.jpg" num="22">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Champion Lash</name>
+			<text>Reach
+{1}{G}, {T}: Champion Lash fights target creature that entered this turn.</text>
+			<set rarity="uncommon" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/23.jpg" num="58">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>3G</manacost>
+				<cmc>4</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Twice-Plagued Briefcase</name>
+			<text>Creatures your opponents control are Frogs and have base power and toughness 1/1 until end of turn.</text>
+			<set rarity="rare" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/24.jpg" num="29">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>4UU</manacost>
+				<cmc>6</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Heir Obscur</name>
+			<text>{1}{W}: Exile Heir Obscure with a time counter on it.
+Suspend 2—{0} (Rather than cast this card from your hand, you may pay {0} and exile it with two time counters on it. At the beginning of your upkeep, remove a time counter. When the last is removed, you may cast it without paying its mana cost. It has haste.)</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/25.jpg" num="8">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Rebel</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Entwined Watcher</name>
+			<text>Flying
+Whenever Entwined Watcher attacks, choose one —
+• Target attacking creature gains flying until end of turn.
+• Target attacking creature gains lifelink until end of turn.</text>
+			<set rarity="uncommon" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/26.jpg" num="6">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Gargoyle</type>
+				<maintype>Creature</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Mechanical Rival</name>
+			<text>Kicker {2} (You may pay an additional {2} as you cast this spell.)
+When Mechanical Rival enters, if it was kicked, it deals damage equal to its power to target creature.</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/27.jpg" num="49">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Golem Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Blazing Bartender</name>
+			<text>Whenever a source you control deals noncombat damage to an opponent or a permanent an opponent controls, Blazing Bartender deals 1 damage to target planeswalker or player.</text>
+			<set rarity="uncommon" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/28.jpg" num="44">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Devil Shaman</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Wrath of Frog</name>
+			<text>Target creature loses all abilities and is a Frog with base power and toughness 1/1 until end of turn.</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/29.jpg" num="15">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Embroiled Detective</name>
+			<text>Trample
+Whenever Embroiled Detective deals damage to an opponent, investigate. (Create a Clue token. It&apos;s an artifact with &quot;{2}, Sacrifice this token: Draw a card.&quot;)</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/30.jpg" num="60">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Devil Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>2GG</manacost>
+				<cmc>4</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Profane Apostle</name>
+			<text>Flying, menace
+Whenever Profane Apostle attacks, it deals 2 damage to each creature defending player controls.</text>
+			<set rarity="mythic" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/31.jpg" num="51">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Horror</type>
+				<maintype>Creature</maintype>
+				<manacost>4RRR</manacost>
+				<cmc>7</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>6/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Gloomblade</name>
+			<text>Flash
+Exile two target creature cards from your graveyard: Gloomblade gains double strike and reach until end of turn.</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/32.jpg" num="34">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Samurai</type>
+				<maintype>Creature</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Plague King</name>
+			<text>{B}{B}, {T}, Sacrifice another non-Human creature: Put a -1/-1 counter on target creature. Its controller loses 2 life.</text>
+			<set rarity="uncommon" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/33.jpg" num="38">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Rat Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>1BB</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Wave the Pestilent Flag</name>
+			<text>Creatures you control get +1/+1.
+Creatures you don&apos;t control get -1/-1.</text>
+			<set rarity="rare" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/34.jpg" num="68">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1WWBB</manacost>
+				<cmc>5</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Bibliomancer</name>
+			<text>Ward {1} (Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {1}.)
+Constellation — Whenever an enchantment enters under your control, put a +1/+1 counter on target creature. Then that creature&apos;s controller draws a card.</text>
+			<set rarity="uncommon" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/35.jpg" num="4">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>1WW</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Paranormal Warden</name>
+			<text>Islandcycling {2} ({2}, Discard this card: Search your library for an Island card, reveal it, put it into your hand, then shuffle.)
+Whenever Paranormal Warden deals damage to a creature, tap that creature and put a stun counter on it.</text>
+			<set rarity="uncommon" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/36.jpg" num="24">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human</type>
+				<maintype>Creature</maintype>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Insolvent Immortal</name>
+			<text>Extort (Whenever you cast a spell, you may pay {WB}. If you do, each opponent loses 1 life and you gain that much life.)
+{3}{WB}{WB}{WB}{WB}, {T}, Sacrifice Insolvent Immortal: Two target players exchange life totals.</text>
+			<set rarity="uncommon" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/37.jpg" num="72">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Warlock</type>
+				<maintype>Creature</maintype>
+				<manacost>W/B</manacost>
+				<cmc>1</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Sandman&apos;s Familiar // Little Nightmares</name>
+			<text>{T}: Target creature gets +0/+1 and gains lifelink until end of turn.
+
+---
+
+Create two 1/1 black Pest creature tokens. (Then exile this card. You may cast the creature later from exile.)</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/38.jpg" num="11">SB</set>
+			<prop>
+				<layout>adventure</layout>
+				<side>front</side>
+				<type>Enchantment Creature — Imp // Sorcery — Adventure</type>
+				<maintype>Creature</maintype>
+				<manacost>W // 1B</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>WB</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Acute Stupor</name>
+			<text>Multikicker {1}{B} (You may pay an additional {1}{B} any number of times as you cast this spell.)
+Tap target creature. Its controller discards a card. Repeat this process for each time Acute Stupor was kicked.</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/39.jpg" num="31">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Sinner&apos;s Sacrifice</name>
+			<text>{T}, Pay 2 life: Draw a card. Add one mana of any color.</text>
+			<set rarity="rare" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/40.jpg" num="79">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>2PP</manacost>
+				<cmc>4</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Split Magician</name>
+			<text>Prowess
+Split Magician can&apos;t be blocked as long as you are attacking with two or more creatures.</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/41.jpg" num="27">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Spirit Construct</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Deadened Hunter</name>
+			<text>Reach
+{T}, Sacrifice another creature that dealt damage to target player this turn: Deadened Hunter deals 2 damage to that player.</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/42.jpg" num="47">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Ranger</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Card Shank</name>
+			<text>Cycling {U} ({U}, Discard this card: Draw a card.)
+{U}, Discard a card: Card Shank gains hexproof until end of turn. Put a +1/+1 counter on Card Shank.</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/43.jpg" num="17">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Sultry Jailbird</name>
+			<text>Haste
+Whenever Sultry Jailbird deals damage to an opponent, investigate. (Create a Clue token. It&apos;s an artifact with &quot;{2}, Sacrifice this token: Draw a card.&quot;)</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/44.jpg" num="56">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Snake Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>RR</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Torment Pulse</name>
+			<text>Enchant creature you control
+At the beginning of your upkeep, enchanted creature deals 1 damage to target player.</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/45.jpg" num="57">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>RR</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Singed Assassin</name>
+			<text>Flying
+{5}{B}, {T}: Destroy target tapped creature.</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/46.jpg" num="25">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Spirit Assassin</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Singed Assassin</name>
+			<text>Flying
+{5}{B}, {T}: Destroy target tapped creature.</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/47.jpg" num="26">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Spirit Assassin</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Spellbreaker</name>
+			<text>Enchant creature
+Enchanted creature has &quot;Whenever this creature deals damage to an opponent exile up to one target enchantment that player controls.&quot;
+Cycling {2}{W} ({2}{W}, Discard this card: Draw a card.)
+When you cycle Spellbreaker, exile up to one target enchantment.</text>
+			<set rarity="uncommon" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/48.jpg" num="12">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Summon Anvil</name>
+			<text>Enchant creature with flying
+When Summon Anvil enters, put two stun counters on enchanted creature.
+Enchanted creature loses flying.
+Cycling {2}{G} ({2}{G}, Discard this card: Draw a card.)
+When you cycle Summon Anvil, target creature you control fights target creature you don&apos;t control.</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/49.jpg" num="66">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Echo Shard</name>
+			<text>When Echo Shard enters, exile target instant or sorcery card from your graveyard.
+Whenever you cast a noncreature spell that isn&apos;t a copy, create a copy of the exiled spell. You may cast the copy.
+{T}: Add one mana of any color. Spend this mana only to cast instant or sorcery spells.</text>
+			<set rarity="rare" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/50.jpg" num="20">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2UU</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Spirit Snatch</name>
+			<text>Enchant creature
+Enchanted creature gets +1/+0 for each noncreature card in your graveyard.
+Whenever enchanted creature deals damage to an opponent or a permanent an opponent controls, surveil 1.</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/51.jpg" num="55">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Curiosity Shop</name>
+			<text>As Curiosity Shop enters, choose a noncreature card type.
+{T}: Add {C}.
+{T}: Add one mana of any color. Spend this mana only to cast spells of the chosen type.
+{5}, {T}, Sacrifice Curiosity Shop. Search your library for a card of the chosen type, reveal it, and put it into your hand. Then shuffle.</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/52.jpg" num="76">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Mechanized Sage</name>
+			<text>When Mechanized Sage enters, you gain 2 life.
+{1}{G}: Until end of turn, all damage that would be dealt to target creature is dealt to Mechanized Sage instead.</text>
+			<set rarity="uncommon" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/53.jpg" num="64">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Construct</type>
+				<maintype>Creature</maintype>
+				<manacost>3G</manacost>
+				<cmc>4</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Colossi Boon</name>
+			<text>Enchant creature
+Enchanted creature gets +2/+2.
+{2}{G}: Enchanted creature gets +2/+2 and can block an additional creature until end of turn.</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/54.jpg" num="59">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Sandfall Razer</name>
+			<text>Whenever Sandfall Razer becomes blocked, it gets +3/+0 until end of turn.
+Madness {1}{R} (If you discard this card, discard it into exile. When you do, cast it for its madness cost or put it into your graveyard.)</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/55.jpg" num="54">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Nightmare Assassin</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Heroic Aura</name>
+			<text>Enchant creature
+Enchanted creature gets +1/+1 and has battle cry and &quot;Whenever this creature attacks, create a 1/1 colorless Minion creature token that&apos;s tapped and attacking.&quot;</text>
+			<set rarity="rare" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/56.jpg" num="71">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2R/W</manacost>
+				<cmc>3</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Creeps En Masse</name>
+			<text>At the beginning of your upkeep, create a 1/1 colorless Minion creature token.
+Whenever one or more token creatures you control deal combat damage to a player, draw a card.</text>
+			<set rarity="uncommon" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/57.jpg" num="75">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>4</manacost>
+				<cmc>4</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Chronos Magnum</name>
+			<text>Suspend 3—{U} (Rather than cast this card from your hand, you may pay {U} and exile it with three time counters on it. At the beginning of your upkeep, remove a time counter. When the last is removed, you may cast it without paying its mana cost. It has haste.)
+When Chronos Magnum is put into exile from anywhere, tap up to one target creature and put a stun counter on it.
+When Chronos Magnum enters, draw a card.</text>
+			<set rarity="uncommon" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/58.jpg" num="18">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Weird Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Ethereal Shift</name>
+			<text>Ethereal Shift costs {1} less to cast if it targets a creature you control.
+Choose one —
+• Exile target creature, then return it to the battlefield under its owner&apos;s control.
+• Target creature phases out. (Treat it and anything attached to it as though they don&apos;t exist until its controller&apos;s next turn.)</text>
+			<set rarity="rare" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/59.jpg" num="70">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1W/U</manacost>
+				<cmc>2</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Vigor</name>
+			<text>Whenever Vigor dies, you may exile another target creature card from your graveyard. If you do, return Vigor to the battlefield tapped under its owner&apos;s control.</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/60.jpg" num="43">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Zombie</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Bequeath</name>
+			<text>Kicker {2} (You may pay an additional {2} as you cast this spell.)
+Choose any number of target enchantment cards in your graveyard that were put there this turn from the battlefield. If Bequeath was kicked, cast one of the cards chosen this way without paying its mana cost. Then return the rest to your hand.</text>
+			<set rarity="rare" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/61.jpg" num="69">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>G/W</manacost>
+				<cmc>1</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Rivet Cannoneer</name>
+			<text>Whenever Rivet Cannoneer attacks or blocks, investigate. (Create a Clue token. It&apos;s an artifact with &quot;{2}, Sacrifice this token: Draw a card.&quot;)
+Artifacts you control have &quot;{2}, {T}: This permanent deals 1 damage to any target.&quot;</text>
+			<set rarity="uncommon" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/62.jpg" num="53">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Artificer</type>
+				<maintype>Creature</maintype>
+				<manacost>2RR</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Mystic&apos;s Carpet</name>
+			<text>Enchant creature
+Enchanted creature has flying and vigilance.
+Whenever enchanted creature attacks or blocks, draw a card.
+Cycling {U} ({U}, Discard this card: Draw a card.)
+When you cycle Mystic&apos;s Carpet, target creature gains flying until end of turn.</text>
+			<set rarity="uncommon" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/63.jpg" num="23">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>The Hidden King</name>
+			<text>When The Hidden King enters, choose a nonland card you own from outside the game.
+Whenever a creature dies, put a loyalty counter on The Hidden King.
+[0]: Each player sacrifices a creature. Return target creature card from your graveyard to your hand.
+[-3]: Surveil X, where X is the number of creatures that died this turn. Then draw two cards.
+[-16]: Cast the chosen card without paying its mana cost.</text>
+			<set rarity="mythic" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/64.jpg" num="35">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Planeswalker — Patron</type>
+				<maintype>Planeswalker</maintype>
+				<manacost>3BBB</manacost>
+				<cmc>6</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<loyalty>4</loyalty>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Moonlit Hunter</name>
+			<text>Reach
+At the beginning of each end step, if Moonlit Hunter dealt damage to an opponent or a permanent an opponent controls this turn, transform it.
+---
+(Back): Clear-Furred Onslaught</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/65_front.jpg" num="50a">SB</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Creature — Human Werewolf</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Clear-Furred Onslaught</related>
+		</card>
+		<card>
+			<name>Clear-Furred Onslaught</name>
+			<text>Menace, trample
+At the beginning of each end step, if Clear-Furred Onslaught did not deal damage to an opponent or a permanent an opponent controls this turn, transform it.
+---
+(Front): Moonlit Hunter</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/65_back.jpg" num="50b">SB</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Creature — Werewolf</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>5/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Moonlit Hunter</related>
+		</card>
+		<card>
+			<name>Soul Urn</name>
+			<text>Soul Urn enters with two charge counters on it.
+{T}, Remove two charge counters from Soul Urn: Draw a card. If there are no charge counters on Soul Urn, sacrifice it.
+{T}, Remove a charge counter from Soul Urn: Add one mana of any color. If there are no charge counters on Soul Urn, sacrifice it.</text>
+			<set rarity="uncommon" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/67.jpg" num="80">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>1</manacost>
+				<cmc>1</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Bloodied Trophy</name>
+			<text>{T}: Choose one —
+• Put a +1/+1 counter on target creature.
+• Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)
+Activate only if a creature you don&apos;t control died this turn and only during your turn.</text>
+			<set rarity="uncommon" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/68.jpg" num="74">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Viscous Masseuse // The Cube</name>
+			<text>Viscous Masseuse enters prepared. (While it&apos;s prepared, you may cast a copy of its spell. Doing so unprepares it.)
+Whenever Viscous Masseuse blocks, it becomes prepared.
+
+---
+
+Prevent all damage that would be dealt to and dealt by target creature you control this turn. You gain 2 life.</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/69.jpg" num="14">SB</set>
+			<prop>
+				<layout>adventure</layout>
+				<side>front</side>
+				<type>Creature — Ooze // Instant</type>
+				<maintype>Creature</maintype>
+				<manacost>1W // 1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Depleted Marshal</name>
+			<text>When Depleted Marshal enters, investigate. (Create a Clue token. It&apos;s an artifact with &quot;{2}, Sacrifice this token: Draw a card.&quot;)
+Sacrifice an artifact: Choose one —
+• Depleted Marshal gains first strike until end of turn.
+• Depleted Marshal gains flying until end of turn.
+• Depleted Marshal gets +2/+0 until end of turn.</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/70.jpg" num="48">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Ranger</type>
+				<maintype>Creature</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Tunnel Rat Enforcer</name>
+			<text>Tunnel Rat Enforcer must be blocked each turn if able.
+Dash {2}{G} (You may cast this spell for its dash cost. If you do, it gains haste, and it&apos;s returned from the battlefield to its owner&apos;s hand at the beginning of the next end step.)</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/71.jpg" num="67">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Goblin Mole</type>
+				<maintype>Creature</maintype>
+				<manacost>2GG</manacost>
+				<cmc>4</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Magus Rounds</name>
+			<text>Enchant creature
+Enchanted creature has trample.
+You may cast this card from your graveyard by paying {2}{RG} instead of its mana cost.</text>
+			<set rarity="rare" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/72.jpg" num="73">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>R/G</manacost>
+				<cmc>1</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Eldritch Calcite</name>
+			<text>Enchant creature
+Enchanted creature has undying and loses all other abilities. (When that creature dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner&apos;s control with a +1/+1 counter on it.)</text>
+			<set rarity="rare" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/73.jpg" num="21">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Maelstrom Scout</name>
+			<text>Landfall — Whenever a land enters under your control, put a +1/+1 counter on up to one target creature other than Maelstrom Scout.
+Landcycling {3} ({3}, Discard this card: Search your library for a Land card, reveal it, put it into your hand, then shuffle.)</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/74.jpg" num="62">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Spirit Scout</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Rekindled Pilot</name>
+			<text>Flying
+Undying (When this creature dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner&apos;s control with a +1/+1 counter on it.)
+Spells that target Rekindled Pilot cost {1} less to cast.
+Activated abilities that target Rekindled Pilot cost {1} less to active. This effect can&apos;t reduce the mana in that cost to less than one mana.</text>
+			<set rarity="rare" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/75.jpg" num="52">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Skeleton</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>The Doorman</name>
+			<text>[+1]: Until end of turn, The Doorman becomes a 3/3 Avatar creature with hexproof and &quot;This creature can&apos;t be blocked.&quot; that&apos;s still a planeswalker.
+[+1]: Target creature can&apos;t be blocked this turn.
+[-2]: Exile target creature. Return it to the battlefield tapped under its owner&apos;s control at the beginning of your next upkeep.
+[-7]: Put a planeswalker card you own from outside the game onto the battlefield. It enters with an additional four loyalty counters on it.</text>
+			<set rarity="mythic" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/76.jpg" num="19">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Planeswalker — Patron</type>
+				<maintype>Planeswalker</maintype>
+				<manacost>2UU</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<loyalty>3</loyalty>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Irus Domini</name>
+			<text>Omnes creaturas dele. Regenerari non possunt.</text>
+			<set rarity="special" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/77.jpg" num="82">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Magus</type>
+				<maintype>Magus</maintype>
+				<manacost>2WW</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Horn of the Show</name>
+			<text>Menace (This creature can&apos;t be blocked except by two or more creatures.)
+Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)
+Horn of the Show can block an additional creature.</text>
+			<set rarity="uncommon" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/78.jpg" num="9">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Unicorn Performer</type>
+				<maintype>Creature</maintype>
+				<manacost>2WW</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Highbrow Stalker</name>
+			<text>Reach
+Whenever a creature dealt damage by Highbrow Stalker this turn dies, draw a card.
+{B}: Transform Highbrow Stalker.
+---
+(Back): Spectral Prowler</text>
+			<set rarity="rare" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/79_front.jpg" num="36a">SB</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Creature — Human Assassin</type>
+				<maintype>Creature</maintype>
+				<manacost>1BB</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Spectral Prowler</related>
+		</card>
+		<card>
+			<name>Spectral Prowler</name>
+			<text>Hexproof
+Spectral Prowler can&apos;t block or be blocked.
+At the beginning of each end step, transform Spectral Prowler.
+---
+(Front): Highbrow Stalker</text>
+			<set rarity="rare" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/79_back.jpg" num="36b">SB</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Creature — Cat Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Highbrow Stalker</related>
+		</card>
+		<card>
+			<name>Benched Savant</name>
+			<text>Reach
+Whenever an opponent casts a spell, they may pay {1}. If they don&apos;t, choose one that hasn&apos;t been chosen this turn —
+• Draw a card.
+• Tap target creature.
+• You gain 2 life.</text>
+			<set rarity="mythic" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/81.jpg" num="3">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Witch</type>
+				<maintype>Creature</maintype>
+				<manacost>2WW</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Strider Harness</name>
+			<text>Equipped creature gets +1/+1 and has haste.
+Equip {1}</text>
+			<set rarity="common" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/82.jpg" num="81">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>The Archmother</name>
+			<text>When The Archmother enters, choose a nonland card you own from outside the game.
+[+1]: Return target creature card with mana value less than the number of loyalty counters on The Archmother from your graveyard to the battlefield.
+[-1]: Surveil 4, then draw a card.
+[-6]: Cast the chosen card without paying its mana cost.</text>
+			<set rarity="mythic" picurl="https://JozziBoi-MTG.github.io/sets/SB-files/img/83.jpg" num="2">SB</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Planeswalker — Patron</type>
+				<maintype>Planeswalker</maintype>
+				<manacost>3WWW</manacost>
+				<cmc>6</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<loyalty>3</loyalty>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+	</cards>
+</cockatrice_carddatabase>
